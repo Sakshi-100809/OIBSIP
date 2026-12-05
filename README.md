@@ -1,51 +1,22 @@
-# SliceOps – Pizza Landing Page 🍕
+# Temperature Converter
 
-A modern, responsive landing page for SliceOps, a fictional pizza brand. This project was developed as part of the Oasis Infobyte Web Development and Designing Internship.
+A responsive temperature conversion website developed as part of the Oasis Infobyte Web Development and Designing Internship.
 
-## 🚀 Features
+## Features
+- Convert between Celsius, Fahrenheit, and Kelvin.
+- Input validation.
+- Absolute zero validation.
+- Displays all three temperature units.
+- Responsive user interface.
 
-- Responsive navigation bar
-- Attractive hero section
-- Pizza menu with three items
-- About Us section
-- Contact information and footer
-- Mobile-friendly layout
-- Modern dark theme with orange accents
-
-## 🛠️ Technologies Used
-
+## Technologies Used
 - HTML5
 - CSS3
-- Google Fonts
-- Unsplash (for images)
+- JavaScript
 
-## 📂 Project Structure
+## Internship
+Oasis Infobyte – Web Development and Designing Internship
+Level 1 – Task 3
 
-```text
-SliceOps/
-│
-├── index.html
-├── style.css
-└── README.md
-```
-
-## 💻 How to Run
-
-1. Download or clone this repository.
-2. Open the project folder.
-3. Double-click `index.html`.
-4. The website will open in your browser.
-
-## 🎯 Internship Project
-
-**Organization:** Oasis Infobyte
-
-**Track:** Web Development and Designing
-
-**Task:** Level 1 – Task 1: Landing Page
-
-## 👩‍💻 Author
-
+## Author
 Sakshi Kanherkar
-
-B.Tech – Artificial Intelligence and Data Science
